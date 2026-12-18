@@ -1,0 +1,47 @@
+# --- Your music and test material (personal, and large) ---
+recordings/
+
+# Allografi's storage folders, in case you point the app at this folder
+sources/
+works/
+
+# Stray audio, MIDI and score files anywhere in the project
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+*.webm
+*.aif
+*.aiff
+*.mid
+*.midi
+*.musicxml
+*.mxl
+
+# --- Operating system clutter ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+
+# --- Editors ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+
+# --- Claude Code: personal settings (the shared .claude/settings.json is kept) ---
+.claude/settings.local.json
+
+# --- Scratch and backups ---
+*.bak
+*.tmp
+*.log
+scratch/
